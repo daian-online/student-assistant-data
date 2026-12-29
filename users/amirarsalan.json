@@ -1,13 +1,5 @@
 {
   "schema_version": 1,
-  "study_records": {
-    "2026-12-30": {
-      "created_at": "2026-12-29T13:48:30.116741Z",
-      "settled": false,
-      "studied_minutes": 120,
-      "target_minutes": 0,
-      "updated_at": "2026-12-29T13:48:30.116741Z"
-    }
-  },
+  "study_records": {},
   "user_id": "amirarsalan"
 }
