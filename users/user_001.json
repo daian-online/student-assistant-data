@@ -11,9 +11,9 @@
     "2026-11-23": {
       "created_at": "2026-12-29T18:15:55.578835Z",
       "settled": false,
-      "studied_minutes": 120,
+      "studied_minutes": 180,
       "target_minutes": 0,
-      "updated_at": "2026-12-29T18:15:57.951840Z"
+      "updated_at": "2026-12-29T18:16:00.277448Z"
     }
   },
   "user_id": "user_001"
