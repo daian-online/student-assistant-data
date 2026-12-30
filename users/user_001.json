@@ -18,6 +18,15 @@
       "score": 19.0,
       "subject": "Math",
       "updated_at": "2026-12-30T14:31:13.539629Z"
+    },
+    {
+      "created_at": "2026-12-30T14:31:16.633146Z",
+      "date": "2026-12-10",
+      "id": "0fc9690f8e5e4507b1e0d15d15817d1d",
+      "max_score": 20.0,
+      "score": 15.0,
+      "subject": "Physics",
+      "updated_at": "2026-12-30T14:31:16.633146Z"
     }
   ],
   "study_records": {
