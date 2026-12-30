@@ -1,5 +1,16 @@
 {
   "schema_version": 1,
+  "scores": [
+    {
+      "created_at": "2026-12-30T14:31:11.375638Z",
+      "date": "2026-12-01",
+      "id": "f3cc1323e1734f0fa8c3920c5cfa6dce",
+      "max_score": 20.0,
+      "score": 18.0,
+      "subject": "Math",
+      "updated_at": "2026-12-30T14:31:11.375638Z"
+    }
+  ],
   "study_records": {
     "2026-11-22": {
       "created_at": "2026-12-29T18:14:52.631115Z",
