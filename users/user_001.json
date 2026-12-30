@@ -36,6 +36,15 @@
       "score": 16.0,
       "subject": "Science",
       "updated_at": "2026-12-30T14:32:13.530542Z"
+    },
+    {
+      "created_at": "2026-12-30T14:32:15.369541Z",
+      "date": "2026-12-20",
+      "id": "57537d10c4f34e548cc4a4bdfc0addc9",
+      "max_score": 20.0,
+      "score": 18.0,
+      "subject": "Science",
+      "updated_at": "2026-12-30T14:32:15.369541Z"
     }
   ],
   "study_records": {
