@@ -27,6 +27,15 @@
       "score": 17.0,
       "subject": "Math",
       "updated_at": "2026-12-30T14:32:08.994100Z"
+    },
+    {
+      "created_at": "2026-12-30T14:32:13.530542Z",
+      "date": "2026-12-05",
+      "id": "25e27d2c42474bd88a2c4593957ff6c0",
+      "max_score": 20.0,
+      "score": 16.0,
+      "subject": "Science",
+      "updated_at": "2026-12-30T14:32:13.530542Z"
     }
   ],
   "study_records": {
